@@ -3,10 +3,10 @@
     "cmux": {
       "flake": false,
       "locked": {
-        "lastModified": 1795446614,
-        "narHash": "sha256-1L4Tc1i7GnSt+1XyyonGk/4wAn/JMw9b0uMOFBZUCqU=",
+        "lastModified": 1796062891,
+        "narHash": "sha256-zYVNsmhyTwMwONT7GjyvzJL2MIvv6iBwZUxR5s+as1A=",
         "ref": "refs/heads/main",
-        "rev": "ab953550d12a4f117f9b174081346bfccb096028",
+        "rev": "9460737c40cf9725349569580d858a1709917241",
         "shallow": true,
         "submodules": true,
         "type": "git",
